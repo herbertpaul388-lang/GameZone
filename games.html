@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games - GameZone Urban Sports Gaming</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🎮 GameZone</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="games.html" class="nav-link active">Games</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Games Hero -->
+    <section class="games-hero">
+        <div class="container">
+            <h1 class="page-title">Choose Your <span class="gradient-text">Game</span></h1>
+            <p class="page-subtitle">Step into the arena and show your skills across multiple sports</p>
+        </div>
+    </section>
+
+    <!-- Games Collection -->
+    <section class="games-collection">
+        <div class="container">
+            <div class="games-grid-full">
+                <div class="game-card-full" data-game-url="https://html5.gamedistribution.com/edbbaebf77684e2487c978537a37e5f4/">
+                    <div class="game-image">
+                        <span class="game-emoji">🏀</span>
+                        <div class="play-overlay">
+                            <div class="play-button">▶</div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Street Hoops</h3>
+                        <p>Take it to the streets in this intense basketball showdown. Perfect your shots, master your moves, and become the king of the court.</p>
+                        <button class="btn btn-primary game-play-btn">Play Game</button>
+                    </div>
+                </div>
+
+                <div class="game-card-full" data-game-url="https://html5.gamedistribution.com/05040a1c4bf5403b94241aff55439297/">
+                    <div class="game-image">
+                        <span class="game-emoji">⚽</span>
+                        <div class="play-overlay">
+                            <div class="play-button">▶</div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Soccer Legends</h3>
+                        <p>Experience the beautiful game like never before. Dribble past defenders, score spectacular goals, and lead your team to victory.</p>
+                        <button class="btn btn-primary game-play-btn">Play Game</button>
+                    </div>
+                </div>
+
+                <div class="game-card-full" data-game-url="https://html5.gamedistribution.com/050f03be01934480a7ec1b8b9d2a4057/">
+                    <div class="game-image">
+                        <span class="game-emoji">🛹</span>
+                        <div class="play-overlay">
+                            <div class="play-button">▶</div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Skate Revolution</h3>
+                        <p>Grind rails, hit ramps, and pull off mind-blowing tricks in this authentic skateboarding experience that captures the soul of street culture.</p>
+                        <button class="btn btn-primary game-play-btn">Play Game</button>
+                    </div>
+                </div>
+
+                <div class="game-card-full" data-game-url="https://html5.gamedistribution.com/9ab793f828274581b717f1471dbc513c/">
+                    <div class="game-image">
+                        <span class="game-emoji">🏈</span>
+                        <div class="play-overlay">
+                            <div class="play-button">▶</div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Urban Football</h3>
+                        <p>Hit the gridiron in this fast-paced football action. Call the plays, make the throws, and lead your team to championship glory.</p>
+                        <button class="btn btn-primary game-play-btn">Play Game</button>
+                    </div>
+                </div>
+
+                <div class="game-card-full" data-game-url="https://html5.gamedistribution.com/ce51ec5132e640b0bae06b129d14bef8/">
+                    <div class="game-image">
+                        <span class="game-emoji">🏒</span>
+                        <div class="play-overlay">
+                            <div class="play-button">▶</div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Ice Hockey Pro</h3>
+                        <p>Take to the ice in this high-energy hockey experience. Speed, precision, and teamwork are your keys to victory on the rink.</p>
+                        <button class="btn btn-primary game-play-btn">Play Game</button>
+                    </div>
+                </div>
+
+                <div class="game-card-full" data-game-url="https://html5.gamedistribution.com/46e8360b2d194ffabcc00cbb1699e7c8/">
+                    <div class="game-image">
+                        <span class="game-emoji">🏐</span>
+                        <div class="play-overlay">
+                            <div class="play-button">▶</div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Beach Volleyball</h3>
+                        <p>Spike, serve, and dive your way to victory in this exciting beach volleyball adventure. Perfect for sunny day gaming sessions.</p>
+                        <button class="btn btn-primary game-play-btn">Play Game</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Modal -->
+    <div id="gameModal" class="game-modal">
+        <div class="game-modal-content">
+            <div class="game-modal-header">
+                <h3 id="gameTitle">Game Title</h3>
+                <button class="close-game" id="closeGame">&times;</button>
+            </div>
+            <iframe id="gameFrame" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎮 GameZone</h3>
+                    <p>Urban sports gaming at its finest</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navigation</h4>
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="games.html">Games</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Support</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GameZone. All rights reserved.</p>
+                <p class="disclaimer"><strong>Note:</strong> All games are provided for entertainment purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
